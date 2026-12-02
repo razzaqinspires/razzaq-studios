@@ -94,47 +94,29 @@ razzaq-studios/
 
 ---
 
-## Production Lifecycle
+## Production Intelligence
 
-Every title follows a traceable development path. The diagram describes the intended workflow; individual project READMEs and manifests report actual progress.
+The production overview is an automatically recalculated statistical inventory—not a lifecycle diagram or decorative chart. It compares the actual file composition across every project and episode in this repository.
 
-```mermaid
-flowchart LR
-    A["01 Concept"] --> B["02 Story Bible"]
-    B --> C["03 Screenplay"]
-    C --> D["04 Character & World Design"]
-    D --> E["05 Visual Assets"]
-    E --> F["06 Storyboard"]
-    F --> G["07 Animatic"]
-    G --> H["08 Animation / Filming"]
-    H --> I["09 Audio & Subtitles"]
-    I --> J["10 Edit & QC"]
-    J --> K["11 Release"]
-    K --> L["12 Archive & Continuity"]
-    L -. "Next episode / revision" .-> B
-```
+The dashboard reports total files, folders containing files, storage footprint, discipline shares, the dominant asset category, and a weighted composition index. It also exposes extension distribution and the largest files in the machine-readable report.
 
-### Asset and script accounting
+<!-- REPOSITORY-METRICS:START -->
+_Statistics will be populated by the repository inventory workflow after its first run._
+<!-- REPOSITORY-METRICS:END -->
 
-Each project uses an asset register to distinguish written specifications from actual production files. The studio does not count a prompt as a rendered asset, or an empty folder as a completed deliverable.
+### How the accounting works
 
-```mermaid
-flowchart TD
-    A["Project Index"] --> B["Project README"]
-    B --> C["Episode / Film Packages"]
-    C --> D["Asset Manifest"]
-    D --> E{"Asset file exists?"}
-    E -->|"No"| F["PENDING"]
-    E -->|"Yes"| G{"QC completed?"}
-    G -->|"No"| H["NEEDS_REVIEW"]
-    G -->|"Yes"| I["DONE"]
-    F --> J["Production report"]
-    H --> J
-    I --> J
-    J --> K["README + Release Notes updated"]
-```
+Each actual file is assigned to exactly one discipline based on its extension. The dashboard calculates:
 
-**Accounting rule:** counts must be computed from files and manifest records in the current Git tree. Never publish invented totals. Folder names alone are not evidence that an asset has been rendered.
+- **Total inventory:** number of files present in the repository working tree.
+- **Share percentage:** files in a discipline divided by all counted files, multiplied by 100.
+- **Weighted points:** discipline file count multiplied by its declared complexity weight.
+- **Composition index:** sum of weighted points divided by total files.
+- **Dominant discipline:** the category containing the largest number of files.
+
+The weights are explicit heuristics for comparing the repository's production mix, not a claim that one creative discipline is objectively harder or more valuable than another. Red identifies audio/video assets; blue identifies narrative and script files; violet identifies visual assets; gold identifies production data; teal identifies code and automation.
+
+The inventory refreshes after commits to the default branch through GitHub Actions. To refresh locally, run `python scripts/update_repository_metrics.py`. The generated data is stored in [documentation/repository-metrics.json](documentation/repository-metrics.json).
 
 ---
 

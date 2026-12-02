@@ -1,0 +1,6 @@
+{
+  "repository": "razzaq-studios",
+  "owner": "razzaqinspires",
+  "version": "1.0.0",
+  "projects": [{"id":"PW-EP01","slug":"palung-waktu","title":"PALUNG WAKTU","type":"original-short-drama-series","path":"stories/palung-waktu","current_episode":"episode-01","package_version":"1.1.0","status":"production-development","note":"Documentation and production specifications are tracked; rendered media must be individually verified."}]
+}

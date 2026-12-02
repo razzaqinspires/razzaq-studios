@@ -1,16 +1,68 @@
+<div align="center">
+
 # RAZZAQ STUDIOS
 
-Independent creative production archive for original stories, screenplays, films, animation series, cinematic universes, and multimedia projects.
+### ORIGINAL STORIES · CINEMA · ANIMATION · WORLDBUILDING
 
-**Repository:** `razzaq-studios`  
-**Owner:** razzaqinspires  
-**Default branch:** `main`
+**An independent creative archive for stories imagined, written, and produced by Arifi Razzaq.**
 
-## Purpose
+[![Repository](https://img.shields.io/badge/GitHub-razzaq--studios-181717?logo=github)](https://github.com/razzaqinspires/razzaq-studios)
+[![Owner](https://img.shields.io/badge/Creator-Arifi%20Razzaq-c8a96a)](https://github.com/razzaqinspires)
+[![License](https://img.shields.io/badge/Rights-All%20Rights%20Reserved-8b6f47)]
+[![Catalog](https://img.shields.io/badge/Works-Original%20Creative%20Projects-26354a)]
 
-This repository is the central source-controlled archive for original creative works. Each title is stored in its own project directory, with episode-level production folders and versioned documentation.
+*Every world begins with an idea. Every story deserves a place to live.*
 
-## Repository structure
+</div>
+
+---
+
+## The Studio
+
+**Razzaq Studios** is the central creative repository for original narrative and screen-based works developed under the creative direction of **Arifi Razzaq**. It brings together story development, screenwriting, cinematic planning, character design, worldbuilding, visual development, animation direction, sound, and production records in one structured archive.
+
+This repository is designed as a long-term home for original intellectual property—not merely a collection of scripts. Each project is organized so that its story canon, creative decisions, source material, production assets, and release history can be understood and continued over time.
+
+### Creative disciplines
+
+| Discipline | Scope |
+|---|---|
+| Story development | Concepts, loglines, synopsis, themes, plot architecture |
+| Screenwriting | Series bibles, episode scripts, scene breakdowns, dialogue |
+| Worldbuilding | Lore, locations, factions, rules, chronology, continuity |
+| Character development | Character bibles, visual identity, costume and expression references |
+| Visual development | Concept art, environments, props, key art, storyboard |
+| Film and animation | Shot design, camera language, motion prompts, animatics |
+| Sound and post-production | Voice, dialogue timing, music, SFX, subtitles, editing |
+| Production archive | Asset manifests, provenance, QC, versioned releases |
+
+---
+
+## Studio Map
+
+The directory structure separates the studio-wide catalog from individual titles and their production packages.
+
+```mermaid
+flowchart TD
+    A["RAZZAQ STUDIOS"] --> B["STORY PROJECTS"]
+    A --> C["FILM PROJECTS"]
+    A --> D["ANIMATION SERIES"]
+    A --> E["SHARED LIBRARY"]
+    A --> F["STUDIO DOCUMENTATION"]
+    B --> G["PALUNG WAKTU"]
+    G --> H["EPISODE 01"]
+    H --> H1["Screenplay"]
+    H --> H2["Characters"]
+    H --> H3["Environments"]
+    H --> H4["Spirits & VFX"]
+    H --> H5["Props"]
+    H --> H6["Storyboard"]
+    H --> H7["Audio & Subtitles"]
+    H --> H8["Animation"]
+    H --> H9["Production & QC"]
+```
+
+### Repository tree
 
 ```text
 razzaq-studios/
@@ -36,34 +88,168 @@ razzaq-studios/
 ├── templates/
 ├── documentation/
 ├── PROJECT_INDEX.json
-└── CONTRIBUTING.md
+├── CONTRIBUTING.md
+└── README.md
 ```
 
-## Current catalog
+---
 
-| Project | Type | Status |
-|---|---|---|
-| [PALUNG WAKTU](stories/palung-waktu/README.md) | Original fantasy short-drama series | In production |
+## Production Lifecycle
 
-## Project organization
+Every title follows a traceable development path. The diagram describes the intended workflow; individual project READMEs and manifests report actual progress.
 
-Every project should include:
-- A project identity and README.
-- Canonical story materials and continuity rules.
-- Character, environment, prop, and VFX bibles.
-- Episode-specific screenplay and dialogue.
-- Storyboard and shot-level animation instructions.
-- Audio, subtitle, and edit references.
-- Asset manifest, QC report, and versioned release notes.
+```mermaid
+flowchart LR
+    A["01 Concept"] --> B["02 Story Bible"]
+    B --> C["03 Screenplay"]
+    C --> D["04 Character & World Design"]
+    D --> E["05 Visual Assets"]
+    E --> F["06 Storyboard"]
+    F --> G["07 Animatic"]
+    G --> H["08 Animation / Filming"]
+    H --> I["09 Audio & Subtitles"]
+    I --> J["10 Edit & QC"]
+    J --> K["11 Release"]
+    K --> L["12 Archive & Continuity"]
+    L -. "Next episode / revision" .-> B
+```
 
-## Asset integrity
+### Asset and script accounting
 
-Do not silently replace canonical source files. Preserve supplied originals, record provenance and attribution, and track file hashes for binary deliverables when they are committed. Large binaries should use Git LFS or GitHub Releases where appropriate. Mark planned assets as `PENDING`; do not represent prompts as rendered assets.
+Each project uses an asset register to distinguish written specifications from actual production files. The studio does not count a prompt as a rendered asset, or an empty folder as a completed deliverable.
 
-## Versioning
+```mermaid
+flowchart TD
+    A["Project Index"] --> B["Project README"]
+    B --> C["Episode / Film Packages"]
+    C --> D["Asset Manifest"]
+    D --> E{"Asset file exists?"}
+    E -->|"No"| F["PENDING"]
+    E -->|"Yes"| G{"QC completed?"}
+    G -->|"No"| H["NEEDS_REVIEW"]
+    G -->|"Yes"| I["DONE"]
+    F --> J["Production report"]
+    H --> J
+    I --> J
+    J --> K["README + Release Notes updated"]
+```
 
-Use semantic project package versions such as `v1.0.0`, `v1.1.0`. Each episode maintains its own version and changelog.
+**Accounting rule:** counts must be computed from files and manifest records in the current Git tree. Never publish invented totals. Folder names alone are not evidence that an asset has been rendered.
 
-## License and rights
+---
 
-Unless a project directory states otherwise, all original creative materials in this repository are reserved works of their respective author. Do not assume an open-source license applies.
+## Current Creative Catalog
+
+| Work | Format | Repository location | Current record |
+|---|---|---|---|
+| **PALUNG WAKTU** | Original fantasy / isekai / mystery short-drama series | [stories/palung-waktu](stories/palung-waktu/README.md) | Episode 01 production specification |
+
+### Featured work — PALUNG WAKTU
+
+**Episode 01: Gadis di Ujung Waktu**
+
+A young man awakens in an unfamiliar world, encounters a mysterious guardian, and activates an ancient timepiece whose awakening appears connected to the world's approaching destruction.
+
+The episode archive is arranged around screenplay, character identity, environments, supernatural effects, props, storyboard, audio, subtitles, animation, and production control.
+
+[Open the PALUNG WAKTU project](stories/palung-waktu/README.md) · [Open Episode 01](stories/palung-waktu/episode-01/README.md)
+
+**Production status is maintained inside the episode README and its asset manifest.** Documentation being available does not imply that all image, audio, animation, or final-video assets have been rendered.
+
+---
+
+## Studio Structure & File Counting
+
+The repository uses two complementary records:
+
+- `PROJECT_INDEX.json` — catalog of creative works and their canonical paths.
+- Project-level `README.md` and asset manifests — production scope, deliverable inventory, and status.
+
+### Counting policy
+
+| Metric | Counting rule |
+|---|---|
+| Projects | Unique project records in `PROJECT_INDEX.json` |
+| Episodes | Episode directories registered within a project |
+| Script files | Actual screenplay, dialogue, scene, and narrative source files |
+| Character assets | Actual character reference files, indexed by character ID |
+| Environment assets | Actual environment plates and reference files |
+| Prop assets | Actual prop reference/render files |
+| Storyboard frames | Unique shot-frame files indexed by Shot ID |
+| Animation clips | Rendered video clips indexed by Shot ID |
+| Audio assets | Source and processed audio files, distinguished by role |
+| Pending assets | Manifest entries with status `PENDING` |
+| Completed assets | Manifest entries with status `DONE` and a verified file path |
+
+For repeatable inventory, update the relevant `asset-manifest.json` and `PROJECT_INDEX.json` in the same change as the files. Where a project adds an automated inventory script, document its command and make the report reproducible from the repository tree.
+
+---
+
+## Creative Integrity, Copyright & Usage
+
+© **Arifi Razzaq. All rights reserved.**
+
+Unless a project-specific notice says otherwise, original stories, screenplays, characters, fictional worlds, plot structures, dialogue, artwork, designs, production documents, and other original creative materials in this repository are reserved to their respective author or rights holder.
+
+**No blanket open-source license is granted by the presence of this public repository.** Public visibility allows people to view the material on GitHub; it does not automatically grant permission to reproduce, republish, adapt, commercialize, train a dataset on, or distribute the works.
+
+### Attribution and permissions
+
+- Do not remove author credits, provenance notes, or copyright notices.
+- Do not present studio works or characters as your own.
+- Do not redistribute substantial project materials or derivative adaptations without prior written permission from the relevant rights holder.
+- Third-party material, if any, remains subject to its own license and attribution terms.
+- A project-level license or rights notice takes precedence for that specific project when it clearly identifies the covered material.
+- For permission, collaboration, licensing, or commercial enquiries, contact the repository owner through the GitHub profile.
+
+### Source and asset provenance
+
+When adding contributed or generated material, record its origin, creator/provider, creation date where known, license/permission basis, source reference, and file hash where practical. Preserve original contributed bytes in a dedicated source area when authorized; do not silently overwrite source files.
+
+---
+
+## Support the Studio
+
+Razzaq Studios is an independent creative effort. Following the work and voluntary contributions help support future writing, visual development, sound production, and independent film projects.
+
+<div align="center">
+
+### Follow the creative work
+
+[![Instagram](https://img.shields.io/badge/Instagram-@ar.zzq-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ar.zzq)
+
+### Support independent production
+
+[![Saweria](https://img.shields.io/badge/Support%20via-Saweria-5B73E8?style=for-the-badge)](https://saweria.co/arifirazzaqofficial)
+
+[Instagram — @ar.zzq](https://instagram.com/ar.zzq) · [Saweria — Support Razzaq Studios](https://saweria.co/arifirazzaqofficial)
+
+*Every contribution is voluntary and helps sustain independent creative production.*
+
+</div>
+
+---
+
+## Repository Governance
+
+- Keep each work inside its appropriate top-level category.
+- Keep each episode's source documents and assets inside its own episode directory.
+- Preserve canonical files; put alternatives and revisions in clearly versioned locations.
+- Use stable IDs for characters, sets, props, VFX, shots, and audio cues.
+- Keep production statuses explicit: `SPECIFICATION_READY`, `PENDING`, `NEEDS_REVIEW`, or `DONE`.
+- Update README, project index, manifests, and changelog when the repository structure or project state changes.
+- Never commit credentials, access tokens, private personal information, or media without the necessary rights.
+- Use Git LFS or GitHub Releases for large binary deliverables where appropriate.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution and production rules.
+
+---
+
+<div align="center">
+
+**RAZZAQ STUDIOS**  
+*An archive of worlds, stories, and images yet to be brought to life.*
+
+[GitHub Repository](https://github.com/razzaqinspires/razzaq-studios) · [Instagram](https://instagram.com/ar.zzq) · [Support](https://saweria.co/arifirazzaqofficial)
+
+</div>

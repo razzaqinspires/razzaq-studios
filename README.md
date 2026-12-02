@@ -101,7 +101,40 @@ The production overview is an automatically recalculated statistical inventory�
 The dashboard reports total files, folders containing files, storage footprint, discipline shares, the dominant asset category, and a weighted composition index. It also exposes extension distribution and the largest files in the machine-readable report.
 
 <!-- REPOSITORY-METRICS:START -->
-_Statistics will be populated by the repository inventory workflow after its first run._
+## Repository Intelligence — Live Inventory
+
+<sub>Automatically calculated from files present in the default branch. Last generated: 2026-12-02T12:54:45+00:00 UTC.</sub>
+
+| Repository measure | Current value |
+|---|---:|
+| **Files counted** | **16** |
+| Directories containing files | 13 |
+| Total file footprint | 0.022 MiB |
+| Weighted composition index | **2.12 / 4.00** |
+| Largest discipline by file count | Narrative & scripts (87.5%) |
+
+### Composition by production discipline
+
+| Discipline | Files | Share of total | Weight | Weighted points |
+|---|---:|---:|---:|---:|
+| <span style="color:#3182CE">●</span> Narrative & scripts | 14 | 87.5% | 2.0× | 28.0 |
+| <span style="color:#805AD5">●</span> Visual & design | 0 | 0.0% | 3.0× | 0.0 |
+| <span style="color:#E53E3E">●</span> Audio & video | 0 | 0.0% | 4.0× | 0.0 |
+| <span style="color:#D69E2E">●</span> Production & data | 1 | 6.2% | 2.5× | 2.5 |
+| <span style="color:#319795">●</span> Code & automation | 1 | 6.2% | 3.5× | 3.5 |
+| <span style="color:#718096">●</span> Other | 0 | 0.0% | 1.0× | 0.0 |
+
+**Color key:** <span style="color:#3182CE">● Blue</span> narrative/scripts · <span style="color:#805AD5">● Violet</span> visual/design · <span style="color:#E53E3E">● Red</span> audio/video · <span style="color:#D69E2E">● Gold</span> production/data · <span style="color:#319795">● Teal</span> code/automation · <span style="color:#718096">● Grey</span> other.
+
+### Statistical method
+- Share = discipline file count ÷ total counted files × 100.
+- Weighted points = discipline file count × declared discipline weight.
+- Composition index = sum of weighted points ÷ total files. This is a transparent heuristic describing the repository's file mix, not a measure of artistic quality.
+- Only actual files are counted. Empty directories and manifest entries without files are excluded.
+- Categories are mutually exclusive by extension. SRT/VTT are grouped with audio/video; JSON/CSV/YAML with production/data.
+
+Machine-readable detail: [repository-metrics.json](documentation/repository-metrics.json). Regenerate locally with \`python scripts/update_repository_metrics.py\`.
+
 <!-- REPOSITORY-METRICS:END -->
 
 ### How the accounting works

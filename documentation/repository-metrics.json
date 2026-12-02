@@ -1,4 +1,118 @@
 {
-  "status": "GENERATED_ON_FIRST_WORKFLOW_RUN",
-  "note": "This inventory is generated from actual repository files by scripts/update_repository_metrics.py."
+  "generated_at_utc": "2026-12-02T12:54:45+00:00",
+  "total_files": 16,
+  "total_directories": 13,
+  "total_bytes": 22785,
+  "total_mib": 0.022,
+  "complexity_index": 2.12,
+  "complexity_method": "Weighted mean of file category counts; narrative 2.0, visual 3.0, audio/video 4.0, production/data 2.5, code/automation 3.5, other 1.0. Heuristic only.",
+  "categories": [
+    {
+      "name": "Narrative & scripts",
+      "files": 14,
+      "share_percent": 87.5,
+      "weight": 2.0,
+      "weighted_points": 28.0,
+      "color": "#3182CE"
+    },
+    {
+      "name": "Visual & design",
+      "files": 0,
+      "share_percent": 0.0,
+      "weight": 3.0,
+      "weighted_points": 0.0,
+      "color": "#805AD5"
+    },
+    {
+      "name": "Audio & video",
+      "files": 0,
+      "share_percent": 0.0,
+      "weight": 4.0,
+      "weighted_points": 0.0,
+      "color": "#E53E3E"
+    },
+    {
+      "name": "Production & data",
+      "files": 1,
+      "share_percent": 6.2,
+      "weight": 2.5,
+      "weighted_points": 2.5,
+      "color": "#D69E2E"
+    },
+    {
+      "name": "Code & automation",
+      "files": 1,
+      "share_percent": 6.2,
+      "weight": 3.5,
+      "weighted_points": 3.5,
+      "color": "#319795"
+    },
+    {
+      "name": "Other",
+      "files": 0,
+      "share_percent": 0.0,
+      "weight": 1.0,
+      "weighted_points": 0.0,
+      "color": "#718096"
+    }
+  ],
+  "top_extensions": [
+    {
+      "extension": ".md",
+      "files": 14,
+      "share_percent": 87.5
+    },
+    {
+      "extension": ".json",
+      "files": 1,
+      "share_percent": 6.2
+    },
+    {
+      "extension": ".py",
+      "files": 1,
+      "share_percent": 6.2
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "README.md",
+      "bytes": 11405
+    },
+    {
+      "path": "scripts/update_repository_metrics.py",
+      "bytes": 5252
+    },
+    {
+      "path": "stories/palung-waktu/episode-01/README.md",
+      "bytes": 2055
+    },
+    {
+      "path": "stories/palung-waktu/README.md",
+      "bytes": 696
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 689
+    },
+    {
+      "path": "PROJECT_INDEX.json",
+      "bytes": 436
+    },
+    {
+      "path": "stories/palung-waktu/episode-01/animation/README.md",
+      "bytes": 329
+    },
+    {
+      "path": "stories/palung-waktu/episode-01/storyboard/README.md",
+      "bytes": 263
+    },
+    {
+      "path": "stories/palung-waktu/episode-01/audio/README.md",
+      "bytes": 257
+    },
+    {
+      "path": "stories/palung-waktu/episode-01/spirits-and-vfx/README.md",
+      "bytes": 232
+    }
+  ]
 }
